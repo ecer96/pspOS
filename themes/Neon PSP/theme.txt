@@ -1,0 +1,11 @@
+# Fondo neón morado y turquesa
+name = Neon PSP
+wallpaper_dim = 40
+bg = #0D0B14
+panel = #16121FC8
+panel_hi = #231C33E0
+line = #3A2F55
+text = #F2EEFF
+dim = #A99BC8
+accent = #8A5CFF
+on_accent = #FFFFFF

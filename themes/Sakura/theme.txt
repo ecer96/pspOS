@@ -1,0 +1,10 @@
+# Rosa sobre fondo oscuro cálido
+name = Sakura
+bg = #1E1519
+panel = #2C1F25
+panel_hi = #3A2931
+line = #4D3842
+text = #F6EEF1
+dim = #B59EA8
+accent = #FF9EC6
+on_accent = #2A1019

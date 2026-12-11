@@ -1,0 +1,11 @@
+# Los cuatro botones de PlayStation en neón
+name = Botones
+wallpaper_dim = 35
+bg = #000000
+panel = #0E0E12C0
+panel_hi = #1A1A20E0
+line = #2E2E38
+text = #F4F4F6
+dim = #A0A0AE
+accent = #3FA9FF
+on_accent = #04121F

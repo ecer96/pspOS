@@ -1,0 +1,10 @@
+# Tema claro
+name = Paper
+bg = #F1EEE7
+panel = #FFFFFF
+panel_hi = #E6E1D7
+line = #D5CFC3
+text = #1F1D1A
+dim = #77716A
+accent = #2F6FEB
+on_accent = #FFFFFF

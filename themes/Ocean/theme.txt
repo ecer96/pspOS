@@ -1,0 +1,10 @@
+# Azules profundos con acento turquesa
+name = Ocean
+bg = #0B1622
+panel = #132233
+panel_hi = #1A2D42
+line = #263D57
+text = #E8F1F8
+dim = #8BA3B8
+accent = #4FE0D0
+on_accent = #06201E
